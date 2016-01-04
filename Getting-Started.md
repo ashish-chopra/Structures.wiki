@@ -1,0 +1,1 @@
+Getting started page lists the getting started ways with "Structures".
