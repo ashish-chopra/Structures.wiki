@@ -1,0 +1,1 @@
+A special section which lists all the code examples which visually represents the working of an algorithm.
