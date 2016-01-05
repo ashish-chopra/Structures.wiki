@@ -42,7 +42,7 @@ Union-Find
 Symbol Tables
 --------------
 * A `generic` Symbol Table implementation for `ordered` data using `binary search` for searching operation - [#ST](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/tables/ST.java)
-* A `generic` Symbol Table for `unordered` data using Oblivious search for searching operation - [#UnorderedST](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/tables/UnorderedST.java)
+* A `generic` Symbol Table for `unordered` data using `oblivious search` for searching operation - [#UnorderedST](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/tables/UnorderedST.java)
 
 
 Trees
