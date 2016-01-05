@@ -20,6 +20,12 @@ Stacks
 
 Queues
 -------
+* A `generic` implementation of `resizable` Queue- [#Queue](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/Stack.java)  
+* A queue implementation using Linked List - [#StackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/StackOfStrings.java)  
+* A queue with a `fixed capacity` using arrays - [#FixedCapacityStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/FixedCapacityStackOfStrings.java)    
+* A queue with `resizable capacity` using arrays - [#ResizableStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/ResizingCapacityStackOfStrings.java)  
+
+
 
 Bags
 -----
