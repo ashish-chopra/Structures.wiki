@@ -4,14 +4,14 @@
 
 
 <a href="welcome" />
-###  Welcome to Structures
+Welcome to Structures
 --------------------------
 
 Everyday we deal with many data structures and algorithms to accomplish our programming task. Structures was born to compile maximum number of Abstract Data Structures and Algorithms, implemented in Java. It is an on-going project, so keep expecting and asking new data types and structures being added to it.
 
 
 <a href="about" />
-### What's different about it?
+What's different about it?
 -------------------------------
 
 Well, Structures started with simple examples like Stacks and Queues initially and eventually it is growing into a big repository with more complex data structures and graph processing algorithms. In simple terms the repository can be divided into three kinds of code :
@@ -23,6 +23,6 @@ Well, Structures started with simple examples like Stacks and Queues initially a
 
 
 <a href="gettingstarted" />
-### Getting Started
+Getting Started
 --------------------
 There are various ways you can start with `Structures` based on what you want to do with it. For different kind of audience we have different options to consume or contribute to it. Go through the getting started guide [here](https://github.com/ashish-chopra/Structures/wiki/Getting-Started)
