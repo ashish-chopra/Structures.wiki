@@ -5,11 +5,17 @@ These data structure are abstract in nature, you can use them as collection in a
 Arrays
 -------
 
+
 Linked Lists
 -------------
 
 Stacks
 ------
+* A `generic` implementation of `resizable` Stack - [#Stack]()  
+* A stack implementation using Linked List - [#StackOfStrings]()  
+* A stack with a `fixed capacity` using arrays - [#FixedCapacityStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/FixedCapacityStackOfStrings.java)    
+* A stack with `resizable capacity` using arrays - [#ResizableStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/FixedCapacityStackOfStrings.java)  
+* A stack with `find()` and `delete()` operation on middle elements - [#StackWithMiddle]()  
 
 Queues
 -------
