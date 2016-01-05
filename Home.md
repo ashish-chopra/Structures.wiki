@@ -1,5 +1,5 @@
 1. <a href="#welcome"> Welcome to Structures </a>
-2. <a href="#about"> What is cool about it? </a>
+2. <a href="#about"> What's different about it? </a>
 3. <a href="#gettingstarted"> How to Start? </a>  
 
 
@@ -23,6 +23,6 @@ Well, Structures started with simple examples like Stacks and Queues initially a
 
 
 <a href="gettingstarted" />
-Getting Started
+How to Start?
 --------------------
 There are various ways you can start with `Structures` based on what you want to do with it. For different kind of audience we have different options to consume or contribute to it. Go through the getting started guide [here](https://github.com/ashish-chopra/Structures/wiki/Getting-Started)
