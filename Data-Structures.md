@@ -1,1 +1,31 @@
-Lists all the data structures as topics and implementations as their lists.
+This page provides an extensive index of all the data structure implementation found in Structures repo, to best of our knowledge and effort. In case, if you find something missing or misleading, let us know.  
+
+These data structure are abstract in nature, you can use them as collection in any of your creative problem, like we did in ours. To know more how to use them, checkout some of our [Creative Problems](https://github.com/ashish-chopra/Structures/wiki/Data-Structures/) section.
+
+Arrays
+-------
+
+Linked Lists
+-------------
+
+Stacks
+------
+
+Queues
+-------
+
+Bags
+-----
+
+Union-Find
+-----------
+
+Symbol Tables
+--------------
+
+Trees
+------
+
+Graphs
+--------
+
