@@ -16,6 +16,7 @@ Stacks
 * A stack with a `fixed capacity` using arrays - [#FixedCapacityStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/FixedCapacityStackOfStrings.java)    
 * A stack with `resizable capacity` using arrays - [#ResizableStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/ResizingCapacityStackOfStrings.java)  
 * A stack with `find()` and `delete()` operation on middle elements - [#StackWithMiddle](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/StackWithMiddle.java)  
+* A Stack with `peek()` operation that returns the last item but does not remove it - [#StackWithPeek] (https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/Stack.java)
 
 Queues
 -------
