@@ -9,6 +9,7 @@ Arrays
 Linked Lists
 -------------
 
+
 Stacks
 ------
 * A `generic` implementation of `resizable` Stack - [#Stack](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/Stack.java)  
@@ -34,6 +35,9 @@ Bags
 
 Union-Find
 -----------
+* A Union-Find implementation for Dynamic Connectivity problem - [#UnionFind](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/unions/UnionFind.java)  
+* Quick Union-Find implementation with optimized `union()` operation - [#QuickUF](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/unions/QuickUF.java)
+* A weighted Quick Union-Find implementation to optimize `union()` and `find()` operation - [#WeightedQuickUF](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/unions/WeightedQuickUF.java)
 
 Symbol Tables
 --------------
