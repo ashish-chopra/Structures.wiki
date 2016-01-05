@@ -20,10 +20,10 @@ Stacks
 
 Queues
 -------
-* A `generic` implementation of `resizable` Queue- [#Queue](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/Stack.java)  
-* A queue implementation using Linked List - [#StackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/StackOfStrings.java)  
-* A queue with a `fixed capacity` using arrays - [#FixedCapacityStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/FixedCapacityStackOfStrings.java)    
-* A queue with `resizable capacity` using arrays - [#ResizableStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/ResizingCapacityStackOfStrings.java)  
+* A `generic` implementation of `resizable` Queue- [#Queue](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/Queue.java)  
+* A queue implementation using Linked List - [#QueueOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/QueueOfStrings.java)  
+* A queue with a `fixed capacity` using arrays - [#FixedCapacityQueueOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/FixedCapacityQueueOfStrings.java)    
+* A queue with `resizable capacity` using arrays - [#ResizableQueueOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/ResizingQueueOfStrings.java)  
 
 
 
