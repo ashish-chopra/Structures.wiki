@@ -1,5 +1,5 @@
 1. <a href="#welcome"> Welcome to Structures </a>
-2. <a href="#about"> How Structures is organised? </a>
+2. <a href="#about"> How "Structures" is organised? </a>
 3. <a href="#gettingstarted"> How to Start? </a>  
 
 
@@ -13,7 +13,7 @@ Everyday, we deal with many data structures and algorithms to accomplish our pro
 
 
 <a href="about" />
-What's different about it?
+How "Structures" is organised?
 -------------------------------
 
 Well, Structures started with simple examples like `Stacks` and `Queues` initially and, eventually it is growing into a big repository with more complex data structures and `graph processing algorithms`. In simple terms the repository can be divided into four kinds of coding samples:
