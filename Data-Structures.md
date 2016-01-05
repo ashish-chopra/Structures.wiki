@@ -16,7 +16,7 @@ Stacks
 * A stack with a `fixed capacity` using arrays - [#FixedCapacityStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/FixedCapacityStackOfStrings.java)    
 * A stack with `resizable capacity` using arrays - [#ResizableStackOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/ResizingCapacityStackOfStrings.java)  
 * A stack with `find()` and `delete()` operation on middle elements - [#StackWithMiddle](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/StackWithMiddle.java)  
-* A Stack with `peek()` operation that returns the last item but does not remove it - [#StackWithPeek] (https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/Stack.java)
+* A Stack with `peek()` operation that returns the last item without removing it - [#StackWithPeek] (https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/stacks/Stack.java)
 
 Queues
 -------
@@ -24,8 +24,9 @@ Queues
 * A queue implementation using Linked List - [#QueueOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/QueueOfStrings.java)  
 * A queue with a `fixed capacity` using arrays - [#FixedCapacityQueueOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/FixedCapacityQueueOfStrings.java)    
 * A queue with `resizable capacity` using arrays - [#ResizableQueueOfStrings](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/ResizingQueueOfStrings.java)  
-
-
+* A `generic` double-ended queue `Deque` implementation - [#Deque](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/Deque.java)  
+* A `generic` randomized queue that returns any random entry - [#RandomizedQueue](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/RandomizedQueue.java)
+* A `generic` Stack-ended queue `Steque` - [#Steque](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/queues/Steque.java)  
 
 Bags
 -----
