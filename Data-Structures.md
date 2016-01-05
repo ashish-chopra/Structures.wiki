@@ -23,6 +23,7 @@ Queues
 
 Bags
 -----
+* An iterable Bag implementation - [#Bag](https://github.com/ashish-chopra/Structures/tree/master/src/main/java/com/bags) 
 
 Union-Find
 -----------
