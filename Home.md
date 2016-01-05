@@ -1,4 +1,3 @@
-
 1. <a href="#welcome"> Welcome to Structures </a>
 2. <a href="#about"> What is cool about it? </a>
 3. <a href="#gettingstarted"> How to Start? </a>
@@ -6,6 +5,8 @@
 
 <a href="welcome" />
 ### Welcome to Structures
+____
+
 
 Everyday we deal with many data structures and algorithms to accomplish our programming task. Structures was born to compile maximum number of Abstract Data Structures and Algorithms, implemented in Java. It is an on-going project, so keep expecting and asking new data types and structures being added to it.
 
@@ -26,4 +27,4 @@ Well, Structures started with simple examples like Stacks and Queues initially a
 <a href="gettingstarted" />
 #### Getting Started
 
-There are various ways you can start with `Structures` based on what you want to do with it. For different kind of audience we have different options to consume or contribute to it. Go through the getting started guide [here]()
+There are various ways you can start with `Structures` based on what you want to do with it. For different kind of audience we have different options to consume or contribute to it. Go through the getting started guide [here](https://github.com/ashish-chopra/Structures/wiki/Getting-Started)
