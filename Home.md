@@ -7,9 +7,9 @@
 Welcome to Structures
 --------------------------
 
-Everyday, we deal with many data structures and algorithms to accomplish our programming tasks. `Structures` was born to compile maximum number of `Abstract Data Structures` and `Algorithms`, implemented in `Java`.  
+Everyday, we deal with many data structures and algorithms to accomplish our programming tasks. `Structures` is a nice compilation of abstract data structures that we could think of! Since its inception, it is growing slowly into a huge collection of an ADT journal.
 
-*It is an on-going project, so keep expecting and asking new data types and structures being added to it.*
+*It is an on-going project, so keep expecting and asking new data types and algorithms into the repo.*
 
 
 <a href="about" />
