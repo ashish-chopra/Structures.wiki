@@ -47,7 +47,7 @@ Symbol Tables
 
 Trees
 ------
-
+* A `generic` Binary Search Tree implementation with ordered operation APIs - [#BST](https://github.com/ashish-chopra/Structures/blob/master/src/main/java/com/trees/BST.java)
 Graphs
 --------
 
