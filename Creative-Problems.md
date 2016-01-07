@@ -1,4 +1,5 @@
-It is a compilation of all the real world significant problems expressed in a language and solved by computer.
+The real world is much amazing and refreshing. There are many real world scenarios that provides an opportunity to write an algorithm to compute. The code samples of the repository in this section typically are some of the real world problems that can be solved by computer by writing an efficient code. Checkout the problems listed below in alphabetical order.
+
 
 Text Buffer
 -------------
