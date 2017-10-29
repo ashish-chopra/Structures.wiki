@@ -4,8 +4,8 @@
 
 
 <a href="welcome" />
-Welcome to Structures
---------------------------
+
+# Welcome to Structures
 
 Everyday, we deal with many data structures and algorithms to accomplish our programming tasks. `Structures` is a nice compilation of abstract data structures that we could think of! Since its inception, it is growing slowly into a huge collection of an ADT journal.
 
@@ -13,8 +13,8 @@ Everyday, we deal with many data structures and algorithms to accomplish our pro
 
 
 <a href="about" />
-How "Structures" is organised?
--------------------------------
+
+# How "Structures" is organised?
 
 Well, Structures started with simple examples like `Stacks` and `Queues` initially and, eventually it is growing into a big repository with more complex data structures and `graph processing algorithms`. In simple terms the repository can be divided into four kinds of coding samples:
 
@@ -26,8 +26,9 @@ Well, Structures started with simple examples like `Stacks` and `Queues` initial
 A well documented index of the code repo is compiled in the wiki pages with the same name as mentioned above, at the right hand sidebar, on this page. You can directly jump to it, or can start with the Getting started guide, first.
 
 <a href="gettingstarted" />
-How to Start?
---------------------
+
+# How to Start?
+
 It depends on you!  
 
 There are various ways you can start with `Structures` based on what you want to do with it. For different kind of audience, we have different options to consume or contribute to it. 
